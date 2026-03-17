@@ -1,7 +1,16 @@
 ---
-title: "wangzhan"
+title: "我的个人主页"
 ---
 
-## Quarto
+# 欢迎来到我的主页
 
-Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+## 关于我
+- 学号：2025303120118
+- 专业：资源利用与植物保护
+- 兴趣：数据分析、机器学习
+
+## 技能
+- R 语言
+- Python
+- Quarto
+
